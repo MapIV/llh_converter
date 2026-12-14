@@ -45,8 +45,6 @@ install(TARGETS llh_converter
   INCLUDES DESTINATION include
 )
 
-ament_target_dependencies(llh_converter)
-
 install(TARGETS llh_converter
   DESTINATION lib/${PROJECT_NAME}
 )
